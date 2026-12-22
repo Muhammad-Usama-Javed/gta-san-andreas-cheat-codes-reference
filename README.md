@@ -31,7 +31,7 @@ A quick reference for the most used Grand Theft Auto: San Andreas cheat codes. O
 ## Full guides
 
 - [Cheat GTA San Andreas PC: 68 codes list](https://getgtasanandreasmodapk.com/cheat-gta-san-andreas-pc/)
-- [Cheat GTA San Andreas PS2](https://getgtasanandreasmodapk.com/cheat-gta-san-andreas-ps2/)
+- [Cheat GTA San Andreas PS2](https://getgtasanandreasmodapk.com/cheat-gta-san-andreas/)
 - [Cheat GTA San Andreas PS3](https://getgtasanandreasmodapk.com/cheat-gta-san-andreas-ps3/)
 - [GTA San Andreas cheats for Android](https://getgtasanandreasmodapk.com/gta-san-andreas-cheats-for-android/)
 - [GTA San Andreas mission list](https://getgtasanandreasmodapk.com/gta-san-andreas-mission-list/)
